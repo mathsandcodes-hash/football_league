@@ -1,0 +1,18 @@
+match_id,season,competition,matchday,match_date,home_team,away_team,home_score,away_score,attendance,referee,player_id,player_name,team,event_type,event_minute,is_home_team
+M-2024-001,2023-24,Premier League,28,2024-03-15,Manchester City FC,Arsenal FC,2,1,53274,M. Oliver,P-001,Erling Haaland,Manchester City FC,GOAL,34,True
+M-2024-001,2023-24,Premier League,28,2024-03-15,Manchester City FC,Arsenal FC,2,1,53274,M. Oliver,P-002,Kevin De Bruyne,Manchester City FC,YELLOW_CARD,57,True
+M-2024-001,2023-24,Premier League,28,2024-03-15,Manchester City FC,Arsenal FC,2,1,53274,M. Oliver,P-003,Bukayo Saka,Arsenal FC,GOAL,66,False
+M-2024-001,2023-24,Premier League,28,2024-03-15,Manchester City FC,Arsenal FC,2,1,53274,M. Oliver,P-004,Phil Foden,Manchester City FC,GOAL,82,True
+M-2024-002,2023-24,Premier League,28,2024-03-16,Liverpool FC,Chelsea FC,3,1,53219,S. Attwell,P-005,Mohamed Salah,Liverpool FC,GOAL,12,True
+M-2024-002,2023-24,Premier League,28,2024-03-16,Liverpool FC,Chelsea FC,3,1,53219,S. Attwell,P-006,Cole Palmer,Chelsea FC,YELLOW_CARD,23,False
+M-2024-002,2023-24,Premier League,28,2024-03-16,Liverpool FC,Chelsea FC,3,1,53219,S. Attwell,P-007,Darwin Nunez,Liverpool FC,GOAL,44,True
+M-2024-002,2023-24,Premier League,28,2024-03-16,Liverpool FC,Chelsea FC,3,1,53219,S. Attwell,P-006,Cole Palmer,Chelsea FC,GOAL,55,False
+M-2024-002,2023-24,Premier League,28,2024-03-16,Liverpool FC,Chelsea FC,3,1,53219,S. Attwell,P-005,Mohamed Salah,Liverpool FC,GOAL,78,True
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,,P. Tierney,,,,,,
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,60704,P. Tierney,P-008,Kai Havertz,Arsenal FC,GOAL,8,True
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,60704,P. Tierney,P-009,Son Heung-min,Tottenham Hotspur FC,GOAL,31,False
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,60704,P. Tierney,P-010,Declan Rice,Arsenal FC,RED_CARD,67,True
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,60704,P. Tierney,P-011,Martin Odegaard,Arsenal FC,GOAL,73,True
+M-2024-003,2023-24,Premier League,29,2024-03-22,Arsenal FC,Tottenham Hotspur FC,2,2,60704,P. Tierney,P-009,Son Heung-min,Tottenham Hotspur FC,GOAL,89,False
+M-2024-004,2023-24,Premier League,29,2024-03-23,Manchester City FC,Liverpool FC,1,1,53400,M. Dean,P-001,Erling Haaland,Manchester City FC,GOAL,22,True
+M-2024-004,2023-24,Premier League,29,2024-03-23,Manchester City FC,Liverpool FC,1,1,53400,M. Dean,P-005,Mohamed Salah,Liverpool FC,GOAL,77,False

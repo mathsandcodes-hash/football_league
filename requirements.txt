@@ -1,0 +1,13 @@
+pandas
+sqlalchemy
+psycopg2-binary
+confluent-kafka
+faker
+python-dotenv
+pyspark
+apache-airflow
+apache-airflow-providers-postgres
+apache-airflow-providers-slack
+apache-airflow-providers-apache-spark
+pytest
+pytest-cov
